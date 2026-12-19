@@ -2612,6 +2612,7 @@ Here are the useful blog list which you can get references & knowledges about iO
    - [StoreKit](https://developer.apple.com/documentation/storekit)
    - [What is a provisioning profile & code signing in iOS?](https://abhimuralidharan.medium.com/what-is-a-provisioning-profile-in-ios-77987a7c54c2)
    - [Apple App Store Screenshots Generator](https://github.com/jawwadfirdousi/apple-appstore-screens-generator) - Open-source tool to generate App Store screenshots faster.
+   - [IAP Screenshot](https://iapscreenshot.com/) - Free in-browser App Store In-App Purchase review screenshot checker for dimensions, format, and alpha transparency across Apple platforms.
   
 ## iOS Version Adoption Tracker
 
