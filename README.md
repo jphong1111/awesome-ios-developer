@@ -1662,6 +1662,7 @@ Enter url of library that you want to install
 - Periphery - A tool to identify unused code in Swift Projects
 - ReactorKit - A framework for a reactive and unidirectional Swift application architecture
 - SwiftGen - SwiftGen is a tool to automatically generate Swift code for resources of your projects (like images etc), to make them type-safe to use. 
+- [ScrollCadence](https://github.com/coderpan/ScrollCadence) - MIT-licensed pure-Swift 6 AppKit diagnostics package for comparing macOS scroll-event timestamps against handler arrival timing on 60 Hz and 120 Hz pipelines.
 - etc...
 
 <p align="right">
